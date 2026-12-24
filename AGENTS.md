@@ -1,0 +1,2 @@
+# Matrix accelerator working notes
+Work in this folder. Start with the signed MAC and defer larger blocks until it passes. Explain signed extension, overflow, reset, valid cycles and stalls using a small example. Preserve demo.py as an independent exact oracle. Run `python -m unittest discover -s tests -v` and report RTL simulation separately. State when no HDL simulator is available. Keep coursework solutions, proprietary libraries and PDKs out of the project.
